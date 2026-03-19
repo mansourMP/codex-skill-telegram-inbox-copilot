@@ -1,0 +1,4 @@
+interface:
+  display_name: "Telegram Inbox Copilot"
+  short_description: "Telegram message triage, reply drafts, and operator handoffs"
+  default_prompt: "Help me use Codex on this Telegram message flow for triage, reply drafting, summaries, and approval-aware handoffs."
